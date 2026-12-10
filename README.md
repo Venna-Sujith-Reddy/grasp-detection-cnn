@@ -9,6 +9,13 @@ as a drop in replacement for its hand written grasp detector.
 The design follows GG-CNN (Morrison, Corke and Leitner, 2018). Training data is
 generated in MuJoCo, so no image was labelled by hand.
 
+![Depth input, predicted quality map, and the grasps each method tries](results/example.png)
+
+One unseen test scene (seed 3000002). The network puts its high quality regions
+on the straight bars of each L and skips the corners; PCA closes across the middle
+of the bottom L, where the fingers would land on the bend. Drawn by
+`scripts/make_figure.py`.
+
 ## Why
 
 The pick and place project finds grasps with PCA: take each blob of points, find
